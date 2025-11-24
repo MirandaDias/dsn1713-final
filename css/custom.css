@@ -3,22 +3,22 @@
 @import url("https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap");
 #hero {
   height: 600px;
-  background-color: #E4E6DB;
+  background-color: #ffffff;
   background-image: url(../images/home-hero.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  position: relative;
-  width: 100%;
-  display: flex;
-  align-items: flex-start;
 }
 
 #hero .hero-text {
   background-color: #FFE8B2;
-  margin-top: 80px;
   height: 100%;
   padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  align-items: flex-start;
 }
 
 /*!
