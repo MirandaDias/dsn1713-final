@@ -1,4 +1,26 @@
 @charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap");
+#hero {
+  height: 600px;
+  background-color: #E4E6DB;
+  background-image: url(../images/home-hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+
+#hero .hero-text {
+  background-color: #FFE8B2;
+  margin-top: 80px;
+  height: 100%;
+  padding: 40px;
+}
+
 /*!
  * Bootstrap  v5.3.8 (https://getbootstrap.com/)
  * Copyright 2011-2025 The Bootstrap Authors
@@ -36,7 +58,7 @@
   --bs-warning: #ffc107;
   --bs-danger: #dc3545;
   --bs-light: #FEFEEA;
-  --bs-dark: #212529;
+  --bs-dark: #654532;
   --bs-primary-rgb: 255, 232, 178;
   --bs-secondary-rgb: 208, 81, 54;
   --bs-success-rgb: 25, 135, 84;
@@ -44,7 +66,7 @@
   --bs-warning-rgb: 255, 193, 7;
   --bs-danger-rgb: 220, 53, 69;
   --bs-light-rgb: 254, 254, 234;
-  --bs-dark-rgb: 33, 37, 41;
+  --bs-dark-rgb: 101, 69, 50;
   --bs-primary-text-emphasis: rgb(102, 92.8, 71.2);
   --bs-secondary-text-emphasis: rgb(83.2, 32.4, 21.6);
   --bs-success-text-emphasis: rgb(10, 54, 33.6);
@@ -2032,13 +2054,13 @@ progress {
 
 .table-dark {
   --bs-table-color: #fff;
-  --bs-table-bg: #212529;
-  --bs-table-border-color: rgb(77.4, 80.6, 83.8);
-  --bs-table-striped-bg: rgb(44.1, 47.9, 51.7);
+  --bs-table-bg: #654532;
+  --bs-table-border-color: rgb(131.8, 106.2, 91);
+  --bs-table-striped-bg: rgb(108.7, 78.3, 60.25);
   --bs-table-striped-color: #fff;
-  --bs-table-active-bg: rgb(55.2, 58.8, 62.4);
+  --bs-table-active-bg: rgb(116.4, 87.6, 70.5);
   --bs-table-active-color: #fff;
-  --bs-table-hover-bg: rgb(49.65, 53.35, 57.05);
+  --bs-table-hover-bg: rgb(112.55, 82.95, 65.375);
   --bs-table-hover-color: #fff;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
@@ -3089,19 +3111,19 @@ textarea.form-control-lg {
 
 .btn-dark {
   --bs-btn-color: #fff;
-  --bs-btn-bg: #212529;
-  --bs-btn-border-color: #212529;
+  --bs-btn-bg: #654532;
+  --bs-btn-border-color: #654532;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: rgb(66.3, 69.7, 73.1);
-  --bs-btn-hover-border-color: rgb(55.2, 58.8, 62.4);
-  --bs-btn-focus-shadow-rgb: 66, 70, 73;
+  --bs-btn-hover-bg: rgb(124.1, 96.9, 80.75);
+  --bs-btn-hover-border-color: rgb(116.4, 87.6, 70.5);
+  --bs-btn-focus-shadow-rgb: 124, 97, 81;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: rgb(77.4, 80.6, 83.8);
-  --bs-btn-active-border-color: rgb(55.2, 58.8, 62.4);
+  --bs-btn-active-bg: rgb(131.8, 106.2, 91);
+  --bs-btn-active-border-color: rgb(116.4, 87.6, 70.5);
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
   --bs-btn-disabled-color: #fff;
-  --bs-btn-disabled-bg: #212529;
-  --bs-btn-disabled-border-color: #212529;
+  --bs-btn-disabled-bg: #654532;
+  --bs-btn-disabled-border-color: #654532;
 }
 
 .btn-outline-primary {
@@ -3224,19 +3246,19 @@ textarea.form-control-lg {
 }
 
 .btn-outline-dark {
-  --bs-btn-color: #212529;
-  --bs-btn-border-color: #212529;
+  --bs-btn-color: #654532;
+  --bs-btn-border-color: #654532;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #212529;
-  --bs-btn-hover-border-color: #212529;
-  --bs-btn-focus-shadow-rgb: 33, 37, 41;
+  --bs-btn-hover-bg: #654532;
+  --bs-btn-hover-border-color: #654532;
+  --bs-btn-focus-shadow-rgb: 101, 69, 50;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #212529;
-  --bs-btn-active-border-color: #212529;
+  --bs-btn-active-bg: #654532;
+  --bs-btn-active-border-color: #654532;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-  --bs-btn-disabled-color: #212529;
+  --bs-btn-disabled-color: #654532;
   --bs-btn-disabled-bg: transparent;
-  --bs-btn-disabled-border-color: #212529;
+  --bs-btn-disabled-border-color: #654532;
   --bs-gradient: none;
 }
 
@@ -6865,8 +6887,8 @@ textarea.form-control-lg {
   text-decoration-color: RGBA(var(--bs-dark-rgb), var(--bs-link-underline-opacity, 1)) !important;
 }
 .link-dark:hover, .link-dark:focus {
-  color: RGBA(26, 30, 33, var(--bs-link-opacity, 1)) !important;
-  text-decoration-color: RGBA(26, 30, 33, var(--bs-link-underline-opacity, 1)) !important;
+  color: RGBA(81, 55, 40, var(--bs-link-opacity, 1)) !important;
+  text-decoration-color: RGBA(81, 55, 40, var(--bs-link-underline-opacity, 1)) !important;
 }
 
 .link-body-emphasis {
