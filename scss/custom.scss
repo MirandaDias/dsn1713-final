@@ -3,12 +3,32 @@
 
 //paste in terminal when re open sass --watch scss:css
 
-$primary:#FFE8B2;
+$primary:#ffe8b2;
 $light:#FEFEEA;
 $secondary:#D05136;
 $dark:#654532;
 
-#hero{
+$headings-font-family: Atma;
+$headings-font-weight: 700;
+$headings-color: $dark;
+
+p{
+    font-family: Nunito;
+}
+
+main .btn{
+  background-color: $secondary;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  padding-left: 25px;
+   padding-right: 25px;
+  border-radius: 50px;
+  font-family: Atma;
+  font-weight: 600;
+}
+
+#hero .hero-home{
   height: 600px;
   background-color: #ffffff;
   background-image: url(../images/home-hero.jpg);
@@ -17,17 +37,50 @@ $dark:#654532;
   background-size: cover;
 }
 
+#hero .hero-about{
+  height: 600px;
+  background-color: #ffffff;
+  background-image: url(../images/about-hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#hero .hero-adopt{
+  height: 600px;
+  background-color: #ffffff;
+  background-image: url(../images/adopt-hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
 #hero .hero-text{
-background-color: $primary;
-height: 100%;
-padding: 40px;
- display: flex;
+  background-color: $primary;
+  background-color: rgba(254, 254, 236, 0.5);
+  height: 100%;
+  padding: 40px;
+  display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: left;
   align-items: flex-start; 
 }
 
+#latest-news{
+padding: 40px;
+background-color: $light;
+}
+
+#adopt-count{
+    padding: 40px;
+   background-color: $primary;
+}
 
 @import "../node_modules/bootstrap/scss/bootstrap";
 
+.navbar-brand{
+    font-family: Atma;
+    font-weight: 600;
+    color: $dark;
+}
