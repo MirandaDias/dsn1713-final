@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap');
 
-//paste in terminal when re open sass --watch scss:css
+//paste in terminal when re open: sass --watch scss:css
 
 $primary:#ffe8b2;
 $light:#FEFEEA;
@@ -14,6 +14,10 @@ $headings-color: $dark;
 
 p{
     font-family: Nunito;
+}
+
+main{
+  background-color: $light;
 }
 
 main .btn{
@@ -77,10 +81,37 @@ background-color: $light;
    background-color: $primary;
 }
 
+.sponsors{
+  background-color: $light;
+  padding: 40px;
+}
+
+.footer a {
+  color: $dark;
+  font-family: Atma;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#cards .card-border{
+  border: 20px solid $primary;
+  border-radius: 0;
+}
+
+#cards .card-body{
+  border-radius: 0;
+  background-color: $light;
+}
+
+#cards .card-img{
+  border-radius: 0;
+  border-bottom: 20px solid $primary;
+}
+
 @import "../node_modules/bootstrap/scss/bootstrap";
 
 .navbar-brand{
-    font-family: Atma;
-    font-weight: 600;
-    color: $dark;
+  font-family: Atma;
+  font-weight: 600;
+  color: $dark;
 }

@@ -5,6 +5,10 @@ p {
   font-family: Nunito;
 }
 
+main {
+  background-color: #FEFEEA;
+}
+
 main .btn {
   background-color: #D05136;
   color: #ffffff;
@@ -64,6 +68,33 @@ main .btn {
 #adopt-count {
   padding: 40px;
   background-color: #ffe8b2;
+}
+
+.sponsors {
+  background-color: #FEFEEA;
+  padding: 40px;
+}
+
+.footer a {
+  color: #654532;
+  font-family: Atma;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#cards .card-border {
+  border: 20px solid #ffe8b2;
+  border-radius: 0;
+}
+
+#cards .card-body {
+  border-radius: 0;
+  background-color: #FEFEEA;
+}
+
+#cards .card-img {
+  border-radius: 0;
+  border-bottom: 20px solid #ffe8b2;
 }
 
 /*!
