@@ -1,8 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap');
 
-//paste in terminal when re open: sass --watch scss:css
-
 $primary:#ffe8b2;
 $light:#FEFEEA;
 $secondary:#D05136;
@@ -13,7 +11,7 @@ $headings-font-weight: 700;
 $headings-color: $dark;
 
 p{
-    font-family: Nunito;
+  font-family: Nunito;
 }
 
 main{
