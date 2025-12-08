@@ -10,6 +10,7 @@ $headings-font-family: Atma;
 $headings-font-weight: 700;
 $headings-color: $dark;
 
+@import "../node_modules/bootstrap/scss/bootstrap";
 p{
   font-family: Nunito;
 }
@@ -105,8 +106,6 @@ background-color: $light;
   border-radius: 0;
   border-bottom: 20px solid $primary;
 }
-
-@import "../node_modules/bootstrap/scss/bootstrap";
 
 .navbar-brand{
   font-family: Atma;

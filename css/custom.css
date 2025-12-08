@@ -1,102 +1,6 @@
 @charset "UTF-8";
 @import url("https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,700;1,700&display=swap");
-p {
-  font-family: Nunito;
-}
-
-main {
-  background-color: #FEFEEA;
-}
-
-main .btn {
-  background-color: #D05136;
-  color: #ffffff;
-  border: none;
-  padding: 10px;
-  padding-left: 25px;
-  padding-right: 25px;
-  border-radius: 50px;
-  font-family: Atma;
-  font-weight: 600;
-}
-
-#hero .hero-home {
-  height: 600px;
-  background-color: #ffffff;
-  background-image: url(../images/home-hero.jpg);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-
-#hero .hero-about {
-  height: 600px;
-  background-color: #ffffff;
-  background-image: url(../images/about-hero.jpg);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-
-#hero .hero-adopt {
-  height: 600px;
-  background-color: #ffffff;
-  background-image: url(../images/adopt-hero.jpg);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-
-#hero .hero-text {
-  background-color: #ffe8b2;
-  background-color: rgba(254, 254, 236, 0.5);
-  height: 100%;
-  padding: 40px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: left;
-  align-items: flex-start;
-}
-
-#latest-news {
-  padding: 40px;
-  background-color: #FEFEEA;
-}
-
-#adopt-count {
-  padding: 40px;
-  background-color: #ffe8b2;
-}
-
-.sponsors {
-  background-color: #FEFEEA;
-  padding: 40px;
-}
-
-.footer a {
-  color: #654532;
-  font-family: Atma;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-#cards .card-border {
-  border: 20px solid #ffe8b2;
-  border-radius: 0;
-}
-
-#cards .card-body {
-  border-radius: 0;
-  background-color: #FEFEEA;
-}
-
-#cards .card-img {
-  border-radius: 0;
-  border-bottom: 20px solid #ffe8b2;
-}
-
 /*!
  * Bootstrap  v5.3.8 (https://getbootstrap.com/)
  * Copyright 2011-2025 The Bootstrap Authors
@@ -11958,6 +11862,102 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+p {
+  font-family: Nunito;
+}
+
+main {
+  background-color: #FEFEEA;
+}
+
+main .btn {
+  background-color: #D05136;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-radius: 50px;
+  font-family: Atma;
+  font-weight: 600;
+}
+
+#hero .hero-home {
+  height: 600px;
+  background-color: #ffffff;
+  background-image: url(../images/home-hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#hero .hero-about {
+  height: 600px;
+  background-color: #ffffff;
+  background-image: url(../images/about-hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#hero .hero-adopt {
+  height: 600px;
+  background-color: #ffffff;
+  background-image: url(../images/adopt-hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#hero .hero-text {
+  background-color: #ffe8b2;
+  background-color: rgba(254, 254, 236, 0.5);
+  height: 100%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  align-items: flex-start;
+}
+
+#latest-news {
+  padding: 40px;
+  background-color: #FEFEEA;
+}
+
+#adopt-count {
+  padding: 40px;
+  background-color: #ffe8b2;
+}
+
+.sponsors {
+  background-color: #FEFEEA;
+  padding: 40px;
+}
+
+.footer a {
+  color: #654532;
+  font-family: Atma;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#cards .card-border {
+  border: 20px solid #ffe8b2;
+  border-radius: 0;
+}
+
+#cards .card-body {
+  border-radius: 0;
+  background-color: #FEFEEA;
+}
+
+#cards .card-img {
+  border-radius: 0;
+  border-bottom: 20px solid #ffe8b2;
+}
+
 .navbar-brand {
   font-family: Atma;
   font-weight: 600;
